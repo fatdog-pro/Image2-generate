@@ -1,0 +1,3 @@
+interface:
+  display_name: "Image2 Generate"
+  short_description: "Generate images through an image2-compatible relay API"
